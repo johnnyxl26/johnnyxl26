@@ -1,33 +1,47 @@
-# 💫 About Me
+<div align="center">
 
-Hi, I'm Johnny Xu — a full-stack developer based in Tres Ríos, Costa Rica 🇨🇷
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Hi,%20I'm%20Johnny%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-I build end-to-end systems: web and desktop apps, the APIs behind them, and the cloud
-plumbing that ties everything together. Lately that's meant point-of-sale software
-running on-site at small restaurants (Electron + Angular front end, Rails API, a
-serverless/Firestore layer bridging to a waitstaff PWA), plus assorted automation —
-timesheet tooling, home-lab/network automation, and in-car Android head-unit apps.
+<img src="https://readme-typing-svg.demolab.com/?lines=Full-stack+engineer+%E2%80%94+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7;Vue+%2B+.NET+at+BuildingLink;Running+a+restaurant+POS+stack+on+the+side;Always+shipping+something&center=true&width=600&height=45&color=58A6FF&vcenter=true&size=22" />
 
-- 🔭 Currently building a multi-tenant restaurant POS stack (desktop app + billing API + cloud bridge)
-- 🛠️ Also tinkering with Android/automotive apps, home automation, and small internal tools
-- 🌱 Keeping Rails and Ruby skills current while working mostly in TypeScript day-to-day
+</div>
 
-## 🌐 Socials
+### 👀 What I'm up to
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/johnnyxu26) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/JohnnyXu26)
+- 💼 **Day job:** full-stack engineer at **BuildingLink** — Vue 3/TypeScript micro-frontend apps and .NET Core services for a property-management SaaS platform, backed by AWS infra provisioned with Terraform.
+- 🍽️ **Side project:** designed, built, and run the full stack behind a restaurant POS — Electron + Angular desktop app, a Rails billing API, and a serverless/Firestore layer bridging to a waitstaff PWA — live in production for two restaurants.
+- 🛠️ **Also tinkering with:** Android/automotive head-unit apps, home-lab automation, and small internal tools (timesheets, expense tracking).
+- 🌱 **Right now:** keeping Ruby/Rails sharp alongside daily TypeScript, and exploring agentic/AI tooling for dev workflows.
 
-## 💻 Tech Stack
+<br/>
 
-**Languages:** ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<div align="center">
 
-**Frameworks & Runtimes:** ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Ruby on Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+### 🧰 Tech Stack
 
-**Data & Infra:** ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,ruby,py,java,cs,html,css&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=angular,vue,react,electron,nodejs,express&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,firebase,docker,aws,terraform,vercel,nginx&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=git,figma,postman&theme=dark" />
 
-**Tools:** ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+<br/><br/>
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=johnnyxl26&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=johnnyxl26&theme=vue-dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=johnnyxl26&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api?username=johnnyxl26&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnnyxl26&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" height="165"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=johnnyxl26&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+### 🔗 Connect
+
+<a href="https://linkedin.com/in/johnnyxu26"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://twitter.com/JohnnyXu26"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%"/>
+
+</div>
